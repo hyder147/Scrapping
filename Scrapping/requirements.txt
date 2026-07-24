@@ -1,0 +1,7 @@
+playwright>=1.44.0
+pandas>=2.2.0
+openpyxl>=3.1.0
+
+# Optional — only needed if you use --sheet-id to export to Google Sheets
+gspread>=6.0.0
+google-auth>=2.29.0
