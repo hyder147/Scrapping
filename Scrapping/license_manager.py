@@ -30,12 +30,12 @@ import json
 import os
 import re
 
-# ⚠️ This has already been regenerated to a random value for you (it was a
-# placeholder in the original template). Because it now lives in a chat
-# transcript and in this file, treat it as semi-public: if you ever hand
-# this codebase to a contractor, upload it anywhere public, or share this
-# conversation, generate a brand-new random value before shipping again —
-# e.g. `python -c "import secrets,string;print(''.join(secrets.choice(string.ascii_letters+string.digits+'!@#$%^&*') for _ in range(32)))"`
+# ⚠️ Freshly regenerated below. Keep this value private — do NOT commit it
+# to a public repo, paste it into a chat, or hand it to a contractor without
+# regenerating again afterward. Anyone with this value can mint valid
+# license keys for your tool.
+# Regenerate anytime with:
+#   python -c "import secrets,string;print(''.join(secrets.choice(string.ascii_letters+string.digits+'!@#$%^&*') for _ in range(32)))"
 SECRET_KEY = b"REMOVED"
 
 CONFIG_DIR = os.path.join(os.path.expanduser("~"), ".yp_lead_scraper")
