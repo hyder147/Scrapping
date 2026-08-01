@@ -1,0 +1,21 @@
+#!/bin/bash
+# -----------------------------------------------------------------
+# Builds LeadScraperPro.app from gui.py. Run this on a Mac machine
+# (PyInstaller cannot cross-compile from Linux/Windows).
+# -----------------------------------------------------------------
+set -e
+
+echo "Installing/upgrading build tools..."
+pip install --upgrade pyinstaller
+
+echo
+echo "Installing Chromium for Playwright (needed for the YellowPages source)..."
+playwright install chromium
+
+echo
+echo "Building LeadScraperPro.app ..."
+pyinstaller --onefile --windowed --name "LeadScraperPro" gui.py
+
+echo
+echo "Done. Find your app at dist/LeadScraperPro.app"
+echo "Remember to test it on a clean machine before shipping."python3 main.py
