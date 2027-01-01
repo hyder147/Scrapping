@@ -14,7 +14,7 @@ How it works:
       the desktop tool simple and works even if your website goes down.
 
 IMPORTANT — before shipping to customers:
-    Change SECRET_KEY below to your own random, private value and NEVER
+    Set LEAD_SCRAPER_LICENSE_SECRET to your own random, private value and NEVER
     share it or commit it to a public repo. Anyone with SECRET_KEY can
     generate valid license keys.
 
@@ -36,7 +36,7 @@ import re
 # license keys for your tool.
 # Regenerate anytime with:
 #   python -c "import secrets,string;print(''.join(secrets.choice(string.ascii_letters+string.digits+'!@#$%^&*') for _ in range(32)))"
-SECRET_KEY = b"REMOVED"
+SECRET_KEY = os.environ.get("LEAD_SCRAPER_LICENSE_SECRET", "").encode()
 
 CONFIG_DIR = os.path.join(os.path.expanduser("~"), ".yp_lead_scraper")
 LICENSE_FILE = os.path.join(CONFIG_DIR, "license.json")
